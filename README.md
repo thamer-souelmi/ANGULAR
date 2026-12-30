@@ -22,7 +22,7 @@ A large, dual-experience **Angular 16** frontend for an integrated HR, project-d
 | --- | --- |
 | **Framework** | Angular `^16.2` (NgModule architecture, Angular CLI `16.2.14`) |
 | **Routes** | 143 route definitions in `src/app/app-routing.module.ts` covering both experiences |
-| **Services** | 42 application services for HTTP, auth, realtime, files, exports and domain logic |
+| **Services** | 42 files in `Services/` covering HTTP, auth, realtime, files, exports and domain logic |
 | **Models** | 45 TypeScript models, DTOs, enums and status types |
 | **Components** | 28 Back Office feature areas and 16 Front Office feature areas |
 | **Tests** | 80 Karma/Jasmine spec files (`*.spec.ts`) |
@@ -127,7 +127,7 @@ There is no `src/environments/` folder yet: API base URLs are configured inside 
     │   ├── FrontOffice/
     │   │   ├── all-template-front/ header-front/ footer-front/ home-front/
     │   │   └── pages/           # JobOffer, Project, Task, Invoice, contract, …
-    │   ├── Services/            # 42 HTTP / WebSocket / domain services
+    │   ├── Services/            # 42 service-layer files (HTTP, auth, realtime, domain)
     │   ├── Models/              # 45 interfaces, DTOs, enums and status types
     │   ├── Helpers/             # HTTP interceptor
     │   ├── customizer/          # theme customizer
